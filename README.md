@@ -8,7 +8,7 @@
 
 | Format | Lien |
 |---|---|
-| 📄 Google Docs | [Lire le rapport complet](https://docs.google.com/METTRE_VOTRE_LIEN_ICI) |
+| 📄 Google Docs | [Lire le rapport complet]((https://docs.google.com/document/d/1Fl6rX5Hi-JZ-NRDonAZbZ3L3CdT8J294ACS1lXJSNY0/edit?usp=sharing)) |
 | 📥 PDF | [`/rapport/Crypto Data Analytics - Notes & Strategie X.pdf`](tornado_cash_analysis/rapport/Crypto%20Data%20Analytics%20-%20Notes%20%26%20Strategie%20X.pdf) |
 
 ---
