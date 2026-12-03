@@ -177,9 +177,6 @@ TornadoCash_analysis/
 │   ├── query_p2_pendant_sanctions.sql
 │   └── query_p3_apres_sanctions.sql
 │
-├── data/
-│   └── Tornado_Cash_Global.xlsx
-│
 └── dashboard/
     ├── vue_ensemble_1.png
     ├── vue_ensemble_2.png
