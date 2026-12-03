@@ -9,7 +9,7 @@
 | Format | Lien |
 |---|---|
 | 📄 Google Docs | [Lire le rapport complet](https://docs.google.com/METTRE_VOTRE_LIEN_ICI) |
-| 📥 PDF | [`/rapport/Crypto Data Analytics - Notes & Strategie X.pdf`](./rapport/Crypto%20Data%20Analytics%20-%20Notes%20%26%20Strategie%20X.pdf) |
+| 📥 PDF | [`/rapport/Crypto Data Analytics - Notes & Strategie X.pdf`](tornado_cash_analysis/rapport/Crypto%20Data%20Analytics%20-%20Notes%20%26%20Strategie%20X.pdf) |
 
 ---
 
@@ -122,18 +122,18 @@ ORDER BY block_timestamp ASC;
 
 ### Dashboard Looker Studio
 
-> Captures disponibles dans [`/dashboard/`](./dashboard/)
+> Captures disponibles dans [`/dashboard/`](tornado_cash_analysis/dashboard/)
 
 **Vue d'ensemble du protocole (2021–2026)**
 
-![Vue d'ensemble 1](./dashboard/vue_ensemble_1.png)
-![Vue d'ensemble 2](./dashboard/vue_ensemble_2.png)
+![Vue d'ensemble 1](tornado_cash_analysis/dashboard/vue_ensemble_1.png)
+![Vue d'ensemble 2](tornado_cash_analysis/dashboard/vue_ensemble_2.png)
 
 **Par période**
 
-![Période 1 — Avant sanctions](./dashboard/periode_1.png)
-![Période 2 — Pendant sanctions](./dashboard/periode_2.png)
-![Période 3 — Après levée](./dashboard/periode_3.png)
+![Période 1 — Avant sanctions](tornado_cash_analysis/dashboard/periode_1.png)
+![Période 2 — Pendant sanctions](tornado_cash_analysis/dashboard/periode_2.png)
+![Période 3 — Après levée](tornado_cash_analysis/dashboard/periode_3.png)
 
 ---
 
