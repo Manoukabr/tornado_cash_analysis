@@ -60,6 +60,10 @@ Pool 1 ETH    →  0x47ce0c6ed5b0ce3d3a51fdb1c52dc66a7c3c2936
 Pool 10 ETH   →  0x910cbd523d972eb0a6f4cae4618ad62622b39dbf
 Pool 100 ETH  →  0xa160cdab225685da1d56aa342ad8841c3b53f291
 ```
+> Le fichier consolidé dépasse la limite GitHub (25 MB).  
+> Il est disponible en téléchargement sur Google Drive :
+
+📊 [Télécharger Tornado_Cash_Global.xlsx](https://docs.google.com/spreadsheets/d/1V6G47AFl8Q03-MCTyrMfR89sIfYkgtJxzS1WaaqJYGE/edit?usp=sharing)
 
 **Variables principales :**
 
